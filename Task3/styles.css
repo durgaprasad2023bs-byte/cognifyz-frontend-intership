@@ -4,13 +4,13 @@ body {
 }
 
 .left {
-  width: 50%;
+  width: 60%;
   text-align: center;       /* center the content */
 }
 
 .right {
-  width: 50%;
-  background: lightgreen;
+  width: 60%;
+  background: lightpink;
   padding: 20px;            /* inner space */
 }
 
