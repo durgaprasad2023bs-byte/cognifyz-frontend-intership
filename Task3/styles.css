@@ -1,0 +1,29 @@
+body {
+  display: flex;            /* side by side */
+  font-family: Arial;
+}
+
+.left {
+  width: 50%;
+  text-align: center;       /* center the content */
+}
+
+.right {
+  width: 50%;
+  background: lightgreen;
+  padding: 20px;            /* inner space */
+}
+
+img {
+  max-width: 60%;           /* image size */
+}
+
+/* For mobile screens */
+@media (max-width: 600px) {
+  body {
+    display: block;         /* one below another */
+  }
+  .left, .right {
+    width: auto;            /* full width */
+  }
+}
