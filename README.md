@@ -1,1 +1,1 @@
-# cognifyz-frontend-intership
+# cognifyz-frontend-internship
